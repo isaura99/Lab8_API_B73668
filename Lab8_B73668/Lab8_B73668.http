@@ -1,0 +1,6 @@
+@Lab8_B73668_HostAddress = http://localhost:5103
+
+GET {{Lab8_B73668_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
